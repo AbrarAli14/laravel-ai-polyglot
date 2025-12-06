@@ -1,5 +1,5 @@
 {
-    "name": "abrarali/laravel-polyglot",
+    "name": "abrarali/laravel-ai-polyglot",
     "description": "Laravel Polyglot: context-aware, AI-powered localization for Laravel 11+.",
     "type": "library",
     "license": "MIT",
@@ -23,8 +23,8 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/AbrarAli14/laravel-polyglot/issues",
-        "source": "https://github.com/AbrarAli14/laravel-polyglot"
+        "issues": "https://github.com/AbrarAli14/laravel-ai-polyglot/issues",
+        "source": "https://github.com/AbrarAli14/laravel-ai-polyglot"
     },
     "require": {
         "php": "^8.2",
