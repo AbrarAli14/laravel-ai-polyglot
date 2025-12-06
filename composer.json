@@ -1,0 +1,48 @@
+{
+    "name": "abrarali/laravel-polyglot",
+    "description": "Laravel Polyglot: context-aware, AI-powered localization for Laravel 11+.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "localization",
+        "translation",
+        "i18n",
+        "l10n",
+        "ai",
+        "openai",
+        "polyglot"
+    ],
+    "homepage": "http://portfolio.elzinabrar.com/",
+    "authors": [
+        {
+            "name": "Abrar Ali",
+            "email": "alfati4560@gmail.com",
+            "homepage": "https://github.com/AbrarAli14",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/AbrarAli14/laravel-polyglot/issues",
+        "source": "https://github.com/AbrarAli14/laravel-polyglot"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/translation": "^11.0|^12.0",
+        "symfony/finder": "^7.0",
+        "nikic/php-parser": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaravelPolyglot\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LaravelPolyglot\\PolyglotServiceProvider"
+            ]
+        }
+    }
+}
